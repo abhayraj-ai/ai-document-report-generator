@@ -6,14 +6,14 @@
 # Python版本要求: >=3.10
 
 # 基础框架
-pydantic>=2.0.0          # 数据验证和设置管理
-loguru>=0.7.0            # 日志记录
+pydantic>=2.14.4          # 数据验证和设置管理
+loguru>=0.8.0            # 日志记录
 python-dotenv>=1.0.0     # 环境变量管理
 aiofiles>=23.0.0         # 异步文件IO
 aiohttp>=3.14.5           # 异步HTTP请求支持 (Playwright辅助、爬虫等场景)
 
 # ---------- CLI和UI ----------
-typer>=0.9.0             # CLI框架
+typer>=0.29.1             # CLI框架
 click>=8.0.0             # CLI工具包
 rich>=13.0.0             # 终端美化输出
 
@@ -32,9 +32,9 @@ langchain-anthropic>=0.1.0  # LangChain Anthropic集成
 langfuse>=2.0.0          # LLM监控和追踪
 
 # ---------- Web搜索和内容提取 ----------
-playwright>=1.40.0       # 浏览器自动化
+playwright>=1.65.2       # 浏览器自动化
 trafilatura>=1.6.0       # 网页内容提取
-beautifulsoup4>=4.12.0   # HTML解析
+beautifulsoup4>=4.15.0   # HTML解析
 lxml>=4.9.0              # XML/HTML处理
 lxml-html-clean>=0.1.0   # HTML清理
 
@@ -61,8 +61,8 @@ python-docx>=1.1.0       # Word文档生成
 pypdf>=3.0.0             # PDF文本解析
 
 # ---------- API服务（可选） ----------
-fastapi>=0.100.0         # Web框架
-uvicorn>=0.23.0          # ASGI服务器
+fastapi>=0.162.5         # Web框架
+uvicorn>=0.54.0          # ASGI服务器
 
 # ---------- 开发和测试 ----------
 pytest>=7.0.0            # 测试框架
