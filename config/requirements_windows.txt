@@ -1,5 +1,5 @@
 # Windows优化版依赖列表 - 使用预编译包
-playwright==1.65.2
+playwright==1.66.1
 trafilatura==1.12.2
 beautifulsoup4==4.15.0
 pydantic==2.14.4
